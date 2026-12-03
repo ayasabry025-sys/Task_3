@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffdf0;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 850px;
+    background-color: #fffef7;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #b7791f;
+    font-weight: bold;
+}
+
+h2 {
+    color: #975a16;
+    margin-bottom: 20px;
+}
+
+.form {
+    background-color: #fff9db;
+    padding: 20px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+input {
+    margin-bottom: 10px;
+}
+
+.form-control {
+    border: 1px solid #f59f00;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #e67700;
+    box-shadow: 0 0 5px #ffe066;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.btn-success {
+    background-color: #e67700;
+    border-color: #e67700;
+}
+
+.btn-success:hover {
+    background-color: #d9480f;
+}
+
+.btn-primary {
+    background-color: #f59f00;
+    border-color: #f59f00;
+    color: #212529;
+}
+
+.btn-primary:hover {
+    background-color: #e67700;
+    color: #212529;
+}
+
+#error {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+#studentList {
+    background-color: #fff9db;
+    border-color: #ffe066 !important;
+    border-radius: 10px;
+}
+
+#committeeReport {
+    background-color: #fff3bf;
+    border-color: #ffd43b !important;
+    border-radius: 10px;
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 8px;
+    }
+
+    .container {
+        padding: 15px;
+        margin: 10px auto;
+    }
+
+    .form {
+        padding: 15px;
+    }
+}
